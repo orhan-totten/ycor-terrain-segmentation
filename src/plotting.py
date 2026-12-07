@@ -15,6 +15,21 @@ CLASS_CMAP = ListedColormap(RGB / 255)
 CLASS_NORM = BoundaryNorm(range(10), 9)
 
 
+# Report figures are drawn at the width they are printed at and included at
+# \linewidth in LaTeX, so the point sizes below are the printed sizes.
+FULL_WIDTH = 6.5  # full text width, 165 mm
+HALF_WIDTH = 3.2  # one of two side-by-side figures, 81 mm
+
+
+def report_style():
+    """Print-size text: 11 pt everywhere."""
+    plt.rcParams.update({
+        "font.size": 11, "axes.titlesize": 11, "axes.labelsize": 11,
+        "xtick.labelsize": 11, "ytick.labelsize": 11, "legend.fontsize": 11,
+        "legend.title_fontsize": 11, "figure.titlesize": 11,
+    })
+
+
 def width_inches(full=True):
     """A4 full-column (17 cm) or single-column (8.5 cm) width."""
     return (17 if full else 8.5) / 2.54

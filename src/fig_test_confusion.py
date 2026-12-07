@@ -1,8 +1,9 @@
 """Row-normalised TEST confusion matrices for the two headline pipelines.
 
 Usage: ``python -m src.fig_test_confusion`` after the test run.
-Reads results/test/*_test.json only (no scoring). 6.5 in wide,
-10.5 pt text, cell text >= 9 pt, vector PDF plus 300 dpi PNG.
+Reads results/test/*_test.json only (no scoring). Headline pair:
+grid32 + SAM 2.1 features (SVM) against the median-seed transfer-learning U-Net.
+Drawn at full text width (printed size): 11 pt text, cell values 9 pt.
 """
 
 import json
@@ -11,17 +12,15 @@ import numpy as np
 
 from .classes import SHORT_NAMES
 from .config import RESULTS_DIR
-from .plotting import plt, save_fig
+from .plotting import FULL_WIDTH, plt, report_style, save_fig
 
-PANELS = (("sam1_sam2enc", "SAM 1 + SAM2enc (SVC)"),
-          ("seg_mnv2_tl_s42", "MobileNetV2 TL (median seed)"))
+PANELS = (("grid32_sam2enc", "grid32 + SAM 2.1\nfeatures (SVM)"),
+          ("seg_mnv2_tl_s42", "U-Net (transfer\nlearning), seed 42"))
 
 
 def main():
-    plt.rcParams.update({"font.size": 10.5, "axes.titlesize": 10.5,
-                         "axes.labelsize": 10.5, "xtick.labelsize": 10.5,
-                         "ytick.labelsize": 10.5})
-    fig, axes = plt.subplots(1, 2, figsize=(6.5, 4.3), sharey=True, layout="constrained")
+    report_style()
+    fig, axes = plt.subplots(1, 2, figsize=(FULL_WIDTH, 4.4), sharey=True, layout="constrained")
     for ax, (name, title) in zip(axes, PANELS):
         metrics = json.loads((RESULTS_DIR / "test" / f"{name}_test.json").read_text())
         # Drop the void row/column: void GT is ignored and void is never predicted.
@@ -35,7 +34,7 @@ def main():
         ax.set(xticks=range(8), yticks=range(8), xticklabels=SHORT_NAMES[1:],
                yticklabels=SHORT_NAMES[1:], xlabel="Predicted class",
                title=f"{title}\ntest mIoU {metrics['miou']:.3f}")
-        plt.setp(ax.get_xticklabels(), rotation=60, ha="right")
+        plt.setp(ax.get_xticklabels(), rotation=60, ha="right", rotation_mode="anchor")
     axes[0].set_ylabel("True class")
     fig.colorbar(image, ax=axes, fraction=0.03, pad=0.02,
                  label="Fraction of true-class pixels")
