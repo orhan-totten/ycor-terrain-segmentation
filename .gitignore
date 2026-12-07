@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.npy
+*.pt
+*.pth
+cache/
+caches/
+checkpoints/
+venv/
+.venv/
+.pytest_cache/
+Data/
+
+# Review sheets are large and reproducible from code; keep out of git
+figures/review/*
+!figures/review/sam_pilot.*
+
+# Staff material: never commit or upload
+Brief/

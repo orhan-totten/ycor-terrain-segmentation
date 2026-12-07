@@ -1,0 +1,12 @@
+# Shared RGB-only embedding cache for every region scheme; no training or scoring.
+seed: 42
+scheme: grid32
+split: all
+limit: null
+model_config: configs/sam2.1/sam2.1_hiera_s.yaml
+checkpoint: 'C:\ml\me52042\models\sam2.1_hiera_small.pt'
+device: cuda
+# Installed SAM2Transforms stretches RGB to 1024x1024 (no bottom padding).
+# Valid rows are derived from transformed coordinates: 64 with this transform.
+# Float16 embeddings: CACHE_DIR/sam2_embed/<iid>.npy
+# Float32 pooled tables: CACHE_DIR/features/<scheme>_sam2enc.npz

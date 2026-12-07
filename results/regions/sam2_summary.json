@@ -1,0 +1,20 @@
+{
+  "model": "sam2",
+  "checkpoint": "C:\\ml\\me52042\\models\\sam2.1_hiera_small.pt",
+  "settings": {
+    "seed": 42,
+    "pred_iou_thresh": 0.7,
+    "stability_score_thresh": 0.92,
+    "stability_score_offset": 0.7,
+    "points_per_side": 32,
+    "min_mask_region_area": 0
+  },
+  "n_images": 32,
+  "scope": "All unique images in the CSV log; latest measurement per iid",
+  "mean_seconds_per_image": 13.694607487502253,
+  "mean_n_masks_raw": 25.5625,
+  "mean_n_regions": 25.5,
+  "mean_coverage_before_fill": 0.5556093103745405,
+  "peak_gpu_mb": 3695.42138671875,
+  "timing": "Synchronized generate() only, includes first-image warm-up"
+}

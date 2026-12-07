@@ -1,0 +1,14 @@
+batch_size: 2
+stage1_epochs: 10
+stage2_epochs: 40
+optimizer: adamw
+lr_stage1: 0.001
+lr_stage2: 0.0001
+weight_decay: 0.0001
+schedule: cosine
+mixed_precision: false
+early_stopping_patience: 10
+seed: 42
+pretrained: true
+encoder: resnet50
+run_name: seg_r50_tl

@@ -1,0 +1,408 @@
+{
+  "image_count": 1076,
+  "full_resolution_wh": [
+    1024,
+    544
+  ],
+  "cache_resolution_wh": [
+    512,
+    272
+  ],
+  "seed": 42,
+  "statistics_resolution": "full-resolution labels",
+  "figure_resolution": "half-resolution RGB and nearest-neighbour labels",
+  "hsv_sampling": "4096 uniform locations/image; at most 12000/class; training classes only",
+  "hsv_sample_counts": {
+    "1": 12000,
+    "2": 12000,
+    "3": 12000,
+    "4": 7795,
+    "5": 12000,
+    "6": 12000,
+    "7": 12000,
+    "8": 12000
+  },
+  "hsv_hue_min_saturation": 0.1,
+  "hsv_hue_kept_counts": {
+    "1": 3119,
+    "2": 9458,
+    "3": 4775,
+    "4": 4721,
+    "5": 8021,
+    "6": 9631,
+    "7": 9586,
+    "8": 3225
+  },
+  "sample_overlay_iids": [
+    "iid000311",
+    "iid000007",
+    "iid000051",
+    "iid000068",
+    "iid000085",
+    "iid000237"
+  ],
+  "sample_overlay_selection": "train only; six different runs; greedy coverage of classes 1-8; lowest iid breaks ties",
+  "classes": [
+    {
+      "split": "all",
+      "class_id": 0,
+      "class_name": "void / unlabelled",
+      "images": 1076,
+      "pixels": 19106930,
+      "pixel_fraction": 0.03187717193329905,
+      "images_with_class": 1076,
+      "image_fraction": 1.0
+    },
+    {
+      "split": "all",
+      "class_id": 1,
+      "class_name": "smooth trail",
+      "images": 1076,
+      "pixels": 89257554,
+      "pixel_fraction": 0.1489134254013452,
+      "images_with_class": 634,
+      "image_fraction": 0.5892193308550185
+    },
+    {
+      "split": "all",
+      "class_id": 2,
+      "class_name": "traversable grass",
+      "images": 1076,
+      "pixels": 81856075,
+      "pixel_fraction": 0.1365651193865274,
+      "images_with_class": 745,
+      "image_fraction": 0.6923791821561338
+    },
+    {
+      "split": "all",
+      "class_id": 3,
+      "class_name": "rough trail",
+      "images": 1076,
+      "pixels": 91294410,
+      "pixel_fraction": 0.152311627462868,
+      "images_with_class": 603,
+      "image_fraction": 0.5604089219330854
+    },
+    {
+      "split": "all",
+      "class_id": 4,
+      "class_name": "puddle",
+      "images": 1076,
+      "pixels": 1064853,
+      "pixel_fraction": 0.001776554483880419,
+      "images_with_class": 44,
+      "image_fraction": 0.040892193308550186
+    },
+    {
+      "split": "all",
+      "class_id": 5,
+      "class_name": "obstacle",
+      "images": 1076,
+      "pixels": 6015464,
+      "pixel_fraction": 0.0100359388026528,
+      "images_with_class": 206,
+      "image_fraction": 0.19144981412639406
+    },
+    {
+      "split": "all",
+      "class_id": 6,
+      "class_name": "non-traversable low vegetation",
+      "images": 1076,
+      "pixels": 37450770,
+      "pixel_fraction": 0.0624812376621696,
+      "images_with_class": 424,
+      "image_fraction": 0.3940520446096654
+    },
+    {
+      "split": "all",
+      "class_id": 7,
+      "class_name": "high vegetation",
+      "images": 1076,
+      "pixels": 212172162,
+      "pixel_fraction": 0.3539788175041087,
+      "images_with_class": 1067,
+      "image_fraction": 0.991635687732342
+    },
+    {
+      "split": "all",
+      "class_id": 8,
+      "class_name": "sky",
+      "images": 1076,
+      "pixels": 61174038,
+      "pixel_fraction": 0.10206010736314886,
+      "images_with_class": 983,
+      "image_fraction": 0.9135687732342007
+    },
+    {
+      "split": "train",
+      "class_id": 0,
+      "class_name": "void / unlabelled",
+      "images": 753,
+      "pixels": 11482803,
+      "pixel_fraction": 0.027374997081984563,
+      "images_with_class": 753,
+      "image_fraction": 1.0
+    },
+    {
+      "split": "train",
+      "class_id": 1,
+      "class_name": "smooth trail",
+      "images": 753,
+      "pixels": 59475468,
+      "pixel_fraction": 0.141789488415822,
+      "images_with_class": 422,
+      "image_fraction": 0.5604249667994687
+    },
+    {
+      "split": "train",
+      "class_id": 2,
+      "class_name": "traversable grass",
+      "images": 753,
+      "pixels": 58889634,
+      "pixel_fraction": 0.14039286042868965,
+      "images_with_class": 536,
+      "image_fraction": 0.7118193891102258
+    },
+    {
+      "split": "train",
+      "class_id": 3,
+      "class_name": "rough trail",
+      "images": 753,
+      "pixels": 67093823,
+      "pixel_fraction": 0.15995164323938926,
+      "images_with_class": 426,
+      "image_fraction": 0.5657370517928287
+    },
+    {
+      "split": "train",
+      "class_id": 4,
+      "class_name": "puddle",
+      "images": 753,
+      "pixels": 822915,
+      "pixel_fraction": 0.001961828982324379,
+      "images_with_class": 30,
+      "image_fraction": 0.0398406374501992
+    },
+    {
+      "split": "train",
+      "class_id": 5,
+      "class_name": "obstacle",
+      "images": 753,
+      "pixels": 2963736,
+      "pixel_fraction": 0.0070655452637977505,
+      "images_with_class": 126,
+      "image_fraction": 0.16733067729083664
+    },
+    {
+      "split": "train",
+      "class_id": 6,
+      "class_name": "non-traversable low vegetation",
+      "images": 753,
+      "pixels": 22762012,
+      "pixel_fraction": 0.054264626161408286,
+      "images_with_class": 258,
+      "image_fraction": 0.3426294820717131
+    },
+    {
+      "split": "train",
+      "class_id": 7,
+      "class_name": "high vegetation",
+      "images": 753,
+      "pixels": 151079321,
+      "pixel_fraction": 0.3601730319263693,
+      "images_with_class": 751,
+      "image_fraction": 0.99734395750332
+    },
+    {
+      "split": "train",
+      "class_id": 8,
+      "class_name": "sky",
+      "images": 753,
+      "pixels": 44893456,
+      "pixel_fraction": 0.10702597850021482,
+      "images_with_class": 699,
+      "image_fraction": 0.9282868525896414
+    },
+    {
+      "split": "val",
+      "class_id": 0,
+      "class_name": "void / unlabelled",
+      "images": 162,
+      "pixels": 3651154,
+      "pixel_fraction": 0.04045910582476625,
+      "images_with_class": 162,
+      "image_fraction": 1.0
+    },
+    {
+      "split": "val",
+      "class_id": 1,
+      "class_name": "smooth trail",
+      "images": 162,
+      "pixels": 17041356,
+      "pixel_fraction": 0.18883838528901145,
+      "images_with_class": 125,
+      "image_fraction": 0.7716049382716049
+    },
+    {
+      "split": "val",
+      "class_id": 2,
+      "class_name": "traversable grass",
+      "images": 162,
+      "pixels": 9487939,
+      "pixel_fraction": 0.10513758884449324,
+      "images_with_class": 100,
+      "image_fraction": 0.6172839506172839
+    },
+    {
+      "split": "val",
+      "class_id": 3,
+      "class_name": "rough trail",
+      "images": 162,
+      "pixels": 10322176,
+      "pixel_fraction": 0.11438192175018155,
+      "images_with_class": 81,
+      "image_fraction": 0.5
+    },
+    {
+      "split": "val",
+      "class_id": 4,
+      "class_name": "puddle",
+      "images": 162,
+      "pixels": 220555,
+      "pixel_fraction": 0.0024440103280172023,
+      "images_with_class": 9,
+      "image_fraction": 0.05555555555555555
+    },
+    {
+      "split": "val",
+      "class_id": 5,
+      "class_name": "obstacle",
+      "images": 162,
+      "pixels": 753676,
+      "pixel_fraction": 0.00835162171784223,
+      "images_with_class": 36,
+      "image_fraction": 0.2222222222222222
+    },
+    {
+      "split": "val",
+      "class_id": 6,
+      "class_name": "non-traversable low vegetation",
+      "images": 162,
+      "pixels": 6593753,
+      "pixel_fraction": 0.07306658399217615,
+      "images_with_class": 76,
+      "image_fraction": 0.4691358024691358
+    },
+    {
+      "split": "val",
+      "class_id": 7,
+      "class_name": "high vegetation",
+      "images": 162,
+      "pixels": 34846739,
+      "pixel_fraction": 0.38614309362163557,
+      "images_with_class": 161,
+      "image_fraction": 0.9938271604938271
+    },
+    {
+      "split": "val",
+      "class_id": 8,
+      "class_name": "sky",
+      "images": 162,
+      "pixels": 7325724,
+      "pixel_fraction": 0.08117768863187637,
+      "images_with_class": 128,
+      "image_fraction": 0.7901234567901234
+    },
+    {
+      "split": "test",
+      "class_id": 0,
+      "class_name": "void / unlabelled",
+      "images": 161,
+      "pixels": 3972973,
+      "pixel_fraction": 0.0442986897756725,
+      "images_with_class": 161,
+      "image_fraction": 1.0
+    },
+    {
+      "split": "test",
+      "class_id": 1,
+      "class_name": "smooth trail",
+      "images": 161,
+      "pixels": 12740730,
+      "pixel_fraction": 0.14205927042182362,
+      "images_with_class": 87,
+      "image_fraction": 0.5403726708074534
+    },
+    {
+      "split": "test",
+      "class_id": 2,
+      "class_name": "traversable grass",
+      "images": 161,
+      "pixels": 13478502,
+      "pixel_fraction": 0.15028543580305764,
+      "images_with_class": 109,
+      "image_fraction": 0.6770186335403726
+    },
+    {
+      "split": "test",
+      "class_id": 3,
+      "class_name": "rough trail",
+      "images": 161,
+      "pixels": 13878411,
+      "pixel_fraction": 0.15474442526246232,
+      "images_with_class": 96,
+      "image_fraction": 0.5962732919254659
+    },
+    {
+      "split": "test",
+      "class_id": 4,
+      "class_name": "puddle",
+      "images": 161,
+      "pixels": 21383,
+      "pixel_fraction": 0.00023842066972848923,
+      "images_with_class": 5,
+      "image_fraction": 0.031055900621118012
+    },
+    {
+      "split": "test",
+      "class_id": 5,
+      "class_name": "obstacle",
+      "images": 161,
+      "pixels": 2298052,
+      "pixel_fraction": 0.025623303414436426,
+      "images_with_class": 44,
+      "image_fraction": 0.2732919254658385
+    },
+    {
+      "split": "test",
+      "class_id": 6,
+      "class_name": "non-traversable low vegetation",
+      "images": 161,
+      "pixels": 8095005,
+      "pixel_fraction": 0.09025938893305284,
+      "images_with_class": 90,
+      "image_fraction": 0.5590062111801242
+    },
+    {
+      "split": "test",
+      "class_id": 7,
+      "class_name": "high vegetation",
+      "images": 161,
+      "pixels": 26246102,
+      "pixel_fraction": 0.2926443070009933,
+      "images_with_class": 155,
+      "image_fraction": 0.9627329192546584
+    },
+    {
+      "split": "test",
+      "class_id": 8,
+      "class_name": "sky",
+      "images": 161,
+      "pixels": 8954858,
+      "pixel_fraction": 0.09984675871877284,
+      "images_with_class": 156,
+      "image_fraction": 0.968944099378882
+    }
+  ],
+  "test_usage": "Descriptive label statistics only; no model evaluation"
+}

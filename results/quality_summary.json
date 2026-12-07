@@ -1,0 +1,174 @@
+{
+  "resolution_wh": [
+    512,
+    272
+  ],
+  "images": 1076,
+  "missing_labels": {
+    "void_pixels": 4707240,
+    "void_fraction": 0.031413418861387495,
+    "void_categories": {
+      "vehicle hood region": {
+        "pixels": 3194952,
+        "share": 0.6787314859662987
+      },
+      "class-boundary strip": {
+        "pixels": 101992,
+        "share": 0.021667049056347244
+      },
+      "other void": {
+        "pixels": 1410296,
+        "share": 0.299601464977354
+      }
+    },
+    "category_order": [
+      "vehicle hood region",
+      "class-boundary strip",
+      "other void"
+    ],
+    "bottom_start_row": 232,
+    "hood_definition": "row >= 0.85 * image height (zero-based rows)",
+    "boundary_definition": "at least two class-mask dilations (classes 1-8), radius-3 disk in cache pixels; hood excluded"
+  },
+  "missing_data_mechanisms": "MCAR/MAR/MNAR cannot be established by this descriptive audit alone",
+  "outlier_policy": "flag only; keep all images; no label imputation",
+  "camera_quality": {
+    "fences": {
+      "brightness": {
+        "q1": 103.82257977653953,
+        "q3": 120.33269007065718,
+        "iqr": 16.510110294117652,
+        "lower": 79.05741433536305,
+        "upper": 145.09785551183364
+      },
+      "rms_contrast": {
+        "q1": 57.350389636613514,
+        "q3": 69.17512702545902,
+        "iqr": 11.824737388845506,
+        "lower": 39.613283553345255,
+        "upper": 86.91223310872728
+      },
+      "laplacian_variance": {
+        "q1": 862.9951503209279,
+        "q3": 2157.614657130672,
+        "iqr": 1294.6195068097443,
+        "lower": -1078.9341098936886,
+        "upper": 4099.543917345289
+      }
+    },
+    "outlier_iids": [
+      "iid000005",
+      "iid000052",
+      "iid000053",
+      "iid000092",
+      "iid000100",
+      "iid000101",
+      "iid000102",
+      "iid000104",
+      "iid000165",
+      "iid000168",
+      "iid000178",
+      "iid000333",
+      "iid000334",
+      "iid000372",
+      "iid000373",
+      "iid000374",
+      "iid000375",
+      "iid000376",
+      "iid000378",
+      "iid000379",
+      "iid000435",
+      "iid000473",
+      "iid000474",
+      "iid000475",
+      "iid000476",
+      "iid000478",
+      "iid000498",
+      "iid000499",
+      "iid000529",
+      "iid000531",
+      "iid000681",
+      "iid000699",
+      "iid000700",
+      "iid000701",
+      "iid000702",
+      "iid000703",
+      "iid000704",
+      "iid000705",
+      "iid000706",
+      "iid000707",
+      "iid000739",
+      "iid000760",
+      "iid000761",
+      "iid000775",
+      "iid000776",
+      "iid000777",
+      "iid000783",
+      "iid000805",
+      "iid000806",
+      "iid000807",
+      "iid000808",
+      "iid000859",
+      "iid000903",
+      "iid000905",
+      "iid000994",
+      "iid001006",
+      "iid001045",
+      "iid001064",
+      "iid001065",
+      "iid001066",
+      "iid001067",
+      "iid001068",
+      "iid001074",
+      "iid001075",
+      "iid001079",
+      "iid001080",
+      "iid001085",
+      "iid001087",
+      "iid001141",
+      "iid001161",
+      "iid001170",
+      "iid001236",
+      "iid001237",
+      "iid001239",
+      "iid001240"
+    ],
+    "sheet_selection": "first up to 12 flagged images in iid order; all retained"
+  },
+  "redundancy": {
+    "within_run": {
+      "pairs": 1032,
+      "percentiles": {
+        "0": 9.046415441176471,
+        "5": 13.713396139705882,
+        "25": 22.697380514705884,
+        "50": 32.428079044117645,
+        "75": 44.22288602941176,
+        "95": 67.19457720588234,
+        "100": 120.69163602941177
+      }
+    },
+    "across_gap": {
+      "pairs": 43,
+      "percentiles": {
+        "0": 31.8984375,
+        "5": 34.33690257352941,
+        "25": 45.822150735294116,
+        "50": 56.37637867647059,
+        "75": 65.3000919117647,
+        "95": 81.12123161764706,
+        "100": 87.61948529411765
+      }
+    }
+  },
+  "redundancy_resolution_wh": [
+    64,
+    34
+  ],
+  "puddle_review": {
+    "images": 44,
+    "resolution": "full-resolution labels and RGB",
+    "order": "descending puddle fraction; 12 images per page"
+  },
+  "test_usage": "Descriptive data-quality audit only; no prediction scoring"
+}

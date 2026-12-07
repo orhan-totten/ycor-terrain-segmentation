@@ -1,0 +1,39 @@
+{
+  "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "C:\\ml\\me52042\\venv\\Scripts\\python.exe",
+  "torch": "2.11.0+cu128",
+  "torch_cuda": "12.8",
+  "keras": "3.15.1",
+  "keras_backend": "torch",
+  "cuda_available": true,
+  "cache_dir": "C:\\ml\\me52042\\cache",
+  "key_packages": [
+    "PyYAML==6.0.3",
+    "albumentations==2.0.8",
+    "imbalanced-learn==0.14.2",
+    "keras==3.15.1",
+    "matplotlib==3.11.2",
+    "numpy==2.5.4",
+    "opencv-python==5.0.0.93",
+    "pandas==3.1.0",
+    "pillow==13.0.0",
+    "scikit-image==0.26.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "segmentation_models_pytorch==0.6.0",
+    "torch==2.11.0+cu128",
+    "torchvision==0.26.0+cu128",
+    "tqdm==4.70.1"
+  ],
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_memory_bytes": 8585216000,
+  "keras_gpu_check": {
+    "passed": true,
+    "imagenet_weights_loaded": true,
+    "fit_steps": 1,
+    "loss": 6.3026580810546875,
+    "device": "cuda:0",
+    "encoder_frozen": true,
+    "loss_name": "SparseCategoricalCrossentropy(from_logits=True, ignore_class=0)"
+  }
+}

@@ -1,0 +1,14 @@
+batch_size: 4
+stage1_epochs: 0
+stage2_epochs: 50
+optimizer: adamw
+lr_stage1: 0.001
+lr_stage2: 0.001
+weight_decay: 0.0001
+schedule: cosine
+mixed_precision: false
+early_stopping_patience: 10
+seed: 44
+pretrained: false
+encoder: mobilenetv2
+run_name: seg_mnv2_scratch

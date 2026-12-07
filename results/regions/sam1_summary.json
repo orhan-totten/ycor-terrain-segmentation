@@ -1,0 +1,20 @@
+{
+  "model": "sam1",
+  "checkpoint": "C:\\ml\\me52042\\models\\sam_vit_b_01ec64.pth",
+  "settings": {
+    "seed": 42,
+    "pred_iou_thresh": 0.7,
+    "stability_score_thresh": 0.92,
+    "stability_score_offset": 0.7,
+    "points_per_side": 32,
+    "min_mask_region_area": 0
+  },
+  "n_images": 1076,
+  "scope": "All unique images in the CSV log; latest measurement per iid",
+  "mean_seconds_per_image": 4.655708118494628,
+  "mean_n_masks_raw": 121.60873605947955,
+  "mean_n_regions": 121.385687732342,
+  "mean_coverage_before_fill": 0.8420980333786627,
+  "peak_gpu_mb": 2770.71142578125,
+  "timing": "Synchronized generate() only, includes first-image warm-up"
+}

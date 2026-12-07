@@ -1,0 +1,5 @@
+scheme: grid32
+height: 272
+width: 512
+cell: 32
+seed: 42

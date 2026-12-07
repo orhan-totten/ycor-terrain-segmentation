@@ -1,0 +1,10 @@
+# Feature extraction only; transformations / scaling belong downstream.
+n_jobs: 6
+seed: 42
+
+# Fixed feature definition in src/features.py:
+# 54 statistical + 14 FFT + 10 LBP + 8 GLCM + 4 interaction + 3 position = 93.
+# Masked RGB / OpenCV HSV statistics; mean-grey-filled 32x32 texture crops.
+# FFT includes DC, eight equal-width radial bands, cycles per resized pixel.
+# GLCM keeps distances 1 and 2 separate and averages the four angles.
+# Retain ALL regions; purity / void filtering and sampling happen downstream.

@@ -1,0 +1,68 @@
+{
+  "sam1_sam2enc - seg_mnv2_tl_s42": {
+    "image": {
+      "difference": -0.030214669167953567,
+      "ci95": [
+        -0.05411264809477971,
+        -0.006132350285310907
+      ],
+      "significant": true,
+      "n_bootstrap": 2000,
+      "unit": "image"
+    },
+    "run": {
+      "difference": -0.030214669167953567,
+      "ci95": [
+        -0.10807703676475819,
+        -0.004567198107735025
+      ],
+      "significant": true,
+      "n_bootstrap": 2000,
+      "unit": "run"
+    }
+  },
+  "grid32_sam2enc - grid32_hand": {
+    "image": {
+      "difference": 0.07078561469404165,
+      "ci95": [
+        0.034057546020003694,
+        0.09869324190519599
+      ],
+      "significant": true,
+      "n_bootstrap": 2000,
+      "unit": "image"
+    },
+    "run": {
+      "difference": 0.07078561469404165,
+      "ci95": [
+        0.029730578171272854,
+        0.10900154245087754
+      ],
+      "significant": true,
+      "n_bootstrap": 2000,
+      "unit": "run"
+    }
+  },
+  "sam1_sam2enc - sam1_hand": {
+    "image": {
+      "difference": 0.01737114007398738,
+      "ci95": [
+        -0.007963573482949802,
+        0.042958420401407384
+      ],
+      "significant": false,
+      "n_bootstrap": 2000,
+      "unit": "image"
+    },
+    "run": {
+      "difference": 0.01737114007398738,
+      "ci95": [
+        -0.025898765037664716,
+        0.050575816903024026
+      ],
+      "significant": false,
+      "n_bootstrap": 2000,
+      "unit": "run"
+    }
+  }
+}

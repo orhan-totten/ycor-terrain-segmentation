@@ -1,0 +1,10 @@
+# All estimators and transformations fit eligible, capped TRAIN regions only.
+seed: 42
+per_class_cap: 3000
+lda_plot_max_points: 4000
+kmeans_n_init: 10
+kmeans_max_iter: 300
+rfe_estimator: logistic_regression  # or random_forest
+rfe_step: 1  # remove one feature per fit for an individual ranking
+rfe_rf_n_estimators: 100
+rfe_rf_n_jobs: 1
