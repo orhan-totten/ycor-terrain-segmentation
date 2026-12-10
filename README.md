@@ -7,6 +7,28 @@ Code for the ME52042 coursework report. It compares two kinds of method for labe
 
 All pipelines are evaluated on a split that keeps whole runs together, are timed end to end, and are converted to traversability cost maps.
 
+## What was built here and what is pretrained
+
+**Models built and trained here**
+
+| Model | Code | What is original |
+|---|---|---|
+| U-Net trained from scratch (main end-to-end model) | `src/seg_model.py`, `src/train_seg.py`, `src/seg_data.py`, `configs/seg_mnv2_scratch.yaml` | Decoder, skip connections and full-resolution head; MobileNetV2 *architecture* with random weights (`pretrained: false`); class-weighted loss, augmentation and two-stage training loop |
+| Region classifiers (logistic regression, LDA, random forest, RBF SVM, MLP) | `src/classical.py`, `configs/classical.yaml` | Fitted to labelled YCOR regions; run-grouped CV tuning, imbalance comparison (none, class weights, undersampling, SMOTE) and selection rule |
+| Grid regions and 93 hand-crafted features | `src/regions.py`, `src/features.py` | Colour, texture and position descriptors designed here |
+
+Also built here: the run-grouped split and data audit (`split.py`, `quality.py`, `eda.py`), metrics and checks (`evaluate.py`, `leakage_check.py`, `kfold_consistency.py`, `test_run.py`), latency timing (`latency_e2e.py`) and cost maps (`traversability.py`).
+
+**Pretrained components, used unchanged as comparison points**
+
+| Component | Used in | Role |
+|---|---|---|
+| SAM 1 ViT-B (Meta checkpoint) | `src/sam_regions.py` | Alternative region proposals to the grid; never retrained |
+| SAM 2.1 Hiera-S image encoder (Meta checkpoint) | `src/sam_features.py` | Frozen feature extractor, compared with the hand-crafted features; the classifiers on top are trained here |
+| ImageNet MobileNetV2 weights (Keras) | `configs/seg_mnv2_tl.yaml` | Initialises the encoder of the transfer-learning U-Net only, to test what pretraining adds over the scratch model |
+
+Standard libraries provide the building blocks: scikit-learn and imbalanced-learn for the classifiers and SMOTE, Keras 3 for the network layers.
+
 ## Layout
 
 | Path | Contents |
